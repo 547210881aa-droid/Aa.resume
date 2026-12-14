@@ -1,0 +1,14 @@
+{
+  "userRule": "Only modify character assets when explicitly requested by user. No character edits during project imports, covers, background, layout or effects work.",
+  "authorizedEdit": "Remove uneven embossed and waxy surface artifacts; preserve existing character design.",
+  "assets": [
+    {
+      "file": "images/hero-ip-character.png",
+      "sha256": "93aa0748c500245f86e780d65dc7ffa91cc651d70bc76f3b317cf34f96254f55"
+    },
+    {
+      "file": "images/hero-ip-body.png",
+      "sha256": "d8638b77161c34bab3d614fa7d226cd14fb2d2a3b73b2328d511e0dc4bbc3991"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+.phone-launch{position:fixed;right:32px;bottom:32px;z-index:10010;border:1px solid #ffffff80;border-radius:999px;padding:14px 22px;background:#171918;color:#fff;cursor:pointer;font:600 14px system-ui;box-shadow:0 8px 30px #0003;white-space:nowrap}
+.phone-panel{--phone-scale:1;--phone-gutter:24px;--device-width:395px;--device-height:832px;position:fixed;right:24px;top:50%;transform:translateY(-50%);z-index:10020;width:min(calc(100vw - var(--phone-gutter)*2),max(240px,calc(var(--device-width)*var(--phone-scale))));font:14px system-ui;color:#fff;box-sizing:border-box}
+.phone-panel[hidden]{display:none!important}.phone-panel *{box-sizing:border-box}
+.phone-toolbar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 8px;padding:8px 10px;background:#171918f5;border:1px solid #ffffff1f;border-radius:12px;min-width:0}
+.phone-toolbar strong{display:block;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;line-height:20px}
+.phone-toolbar button{flex:none;border:0;border-radius:8px;padding:7px 10px;background:#fff;color:#222;cursor:pointer;font:inherit;white-space:nowrap;line-height:20px}
+.phone-projects{display:flex;gap:4px;margin:0 0 10px;padding:4px;border:1px solid #ffffff26;border-radius:12px;background:#171918f5;min-width:0}
+.phone-projects button{flex:1 1 0;min-width:0;border:0;border-radius:8px;padding:9px 5px;background:transparent;color:#bdc3c1;cursor:pointer;font:600 13px/18px system-ui;white-space:nowrap}
+.phone-projects button[aria-selected="true"]{background:#fff;color:#171918}.phone-panel button:focus-visible{outline:2px solid #86b3ff;outline-offset:1px}
+/* The shared shell scales as a unit. Both app documents retain a 375 x 812 viewport. */
+.phone-device{position:relative;width:var(--device-width);height:var(--device-height);padding:10px;border-radius:54px;background:linear-gradient(100deg,#090a0b 0%,#626569 3%,#242629 6%,#08090a 30%,#252629 75%,#66696d 97%,#111214 100%);box-shadow:inset 0 0 0 1px #96999c,inset 0 0 0 3px #242527,0 24px 60px #0006;transform:scale(var(--phone-scale));transform-origin:top left;margin-left:calc((100% - var(--device-width)*var(--phone-scale))/2);margin-bottom:calc(var(--device-height)*(var(--phone-scale) - 1));isolation:isolate}
+.phone-device:before,.phone-device:after{content:"";position:absolute;pointer-events:none;border-radius:51px;z-index:3}
+.phone-device:before{inset:3px;border:2px solid #050607;box-shadow:inset 0 0 0 1px #ffffff1c}
+.phone-device:after{inset:7px;border-radius:47px;box-shadow:0 0 0 1px #0009,inset 0 1px 2px #ffffff24}
+.phone-screen{position:relative;z-index:2;width:375px;height:812px;border-radius:44px;overflow:hidden;background:#fff;isolation:isolate}
+.phone-screen iframe{position:absolute;inset:0;display:block;border:0;margin:0;padding:0;width:375px;height:812px;border-radius:0;background:#ffce6e;overflow:hidden}
+.phone-screen iframe[hidden]{display:none!important}.phone-screen iframe[data-project="woyou"]{background:#fefefe}
+.phone-island{position:absolute;z-index:5;top:21px;left:50%;transform:translateX(-50%);width:112px;height:30px;border-radius:20px;background:#050506;box-shadow:inset 0 0 0 .5px #ffffff13;pointer-events:none}
+.phone-island:before{content:"";position:absolute;right:11px;top:10px;width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 58% 39%,#19304d 0%,#101b2b 25%,#06090e 55%,#030405 72%);box-shadow:0 0 0 1px #15171b}
+.phone-island:after{content:"";position:absolute;right:13px;top:12px;width:2px;height:2px;border-radius:50%;background:#446b95;opacity:.55}
+.phone-speaker{position:absolute;top:4px;left:50%;transform:translateX(-50%);width:64px;height:2px;border-radius:2px;background:#030405;box-shadow:0 1px #ffffff12;pointer-events:none;z-index:4}
+.phone-hardware{position:absolute;z-index:-1;width:3px;border-radius:3px;background:linear-gradient(90deg,#181a1c,#66696d,#202225);box-shadow:0 0 0 .5px #0008;pointer-events:none}
+.phone-action{left:-2px;top:105px;height:23px}.phone-volume-up{left:-2px;top:155px;height:50px}.phone-volume-down{left:-2px;top:218px;height:50px}.phone-power{right:-2px;top:178px;height:73px}.phone-camera-control{right:-2px;top:366px;height:44px;width:2px}
+@media(max-width:600px){.phone-launch{right:16px;bottom:18px}.phone-panel{right:12px;--phone-gutter:12px}}
